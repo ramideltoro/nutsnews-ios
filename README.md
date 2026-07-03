@@ -2,6 +2,8 @@
 
 Native SwiftUI iOS app for NutsNews.
 
+Shared product and iOS documentation lives in `ramideltoro/nutsnews-docs` so documentation-only updates do not trigger iOS app workflows.
+
 ## Current MVP
 
 - Native SwiftUI article feed
@@ -34,3 +36,8 @@ https://www.nutsnews.com/api/articles
 The app supports both camelCase and snake_case article fields, including `thumbnailUrl`, `thumbnail_url`, `imageUrl`, and `image_url`.
 
 No Supabase service keys, OpenAI keys, Cloudflare secrets, or Apple signing secrets belong in this repo.
+
+## Documentation
+
+- Shared documentation: https://github.com/ramideltoro/nutsnews-docs
+- iOS update notes: https://github.com/ramideltoro/nutsnews-docs/tree/main/ios
