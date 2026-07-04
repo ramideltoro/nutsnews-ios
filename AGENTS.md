@@ -4,7 +4,7 @@
 
 This is the NutsNews iOS repository.
 
-- Repository: https://github.com/ramideltoro/nutsnews-ios
+- Main repository: https://github.com/ramideltoro/nutsnews-ios
 - Shared documentation repository: https://github.com/ramideltoro/nutsnews-docs
 - Primary branch: main
 
@@ -13,9 +13,10 @@ This is the NutsNews iOS repository.
 - MUST read this AGENTS.md before editing.
 - MUST run `git status --short` before editing.
 - MUST preserve user changes.
-- MUST NOT commit secrets, signing credentials, provisioning profiles, API keys, tokens, database dumps, or private credentials.
-- MUST prefer the smallest safe change that solves the issue.
+- MUST NOT commit secrets, `.env` files, API keys, tokens, signing credentials, provisioning profiles, database dumps, or private credentials.
+- MUST prefer the smallest safe code change that solves the issue.
 - MUST inspect existing project patterns before adding new files or dependencies.
+- MUST preserve existing app style unless the requested task explicitly changes it.
 - MUST NOT add production dependencies unless clearly needed.
 
 ## Documentation Ownership
@@ -23,7 +24,8 @@ This is the NutsNews iOS repository.
 - All documentation-only changes belong in `ramideltoro/nutsnews-docs`.
 - Documentation-only changes in `ramideltoro/nutsnews-docs` MUST be committed and pushed directly to `main`. Do not create a PR for docs-only changes in the docs repo.
 - If direct push to `main` in `ramideltoro/nutsnews-docs` is blocked by branch protection, STOP and report the blocker. MUST NOT silently create a PR.
-- Product, operations, deployment, cache, automation, environment, architecture, runbook, and cross-repo documentation MUST live in `ramideltoro/nutsnews-docs`.
+- Product, operations, deployment, cache, automation, environment, architecture, runbook, and cross-repo documentation MUST live in `ramideltoro/nutsnews-docs`, not in this iOS repository.
+- Documentation-only updates MUST NOT trigger iOS app workflows.
 
 ## Pull Request Workflow
 
